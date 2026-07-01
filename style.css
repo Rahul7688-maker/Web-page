@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background: #0077ff;
+    color:white;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero{
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.btn{
+  display: inline-block;
+  background: #0077ff;
+  color: white;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+}
+
+footer{
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
+}
